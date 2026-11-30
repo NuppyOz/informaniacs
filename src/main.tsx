@@ -3,6 +3,8 @@ import { createRoot } from "react-dom/client";
 import { Mail, ArrowUpRight, CircleDot } from "lucide-react";
 import { TbBrandFacebook as Facebook, TbBrandInstagram as Instagram, TbBrandTiktok as TikTok, TbBrandWhatsapp as WhatsApp } from "react-icons/tb";  
 import "./styles.css";
+import logo from "../public/brand/logo-horizontal.svg";
+
 
 type Node = {
     index: string;
@@ -80,7 +82,7 @@ function Connection({ node }: { node: Node }) {
                 </div>
             </div>
             <div className="node-bottom">
-                <span>{node.url ? "Explorar conexión" : "Canal en preparación"}</span>
+                <span>{node.url ? "Visitanos" : "Canal en preparación"}</span>
                 {node.url ? <ArrowUpRight size={18} /> : <CircleDot size={18} />}
             </div>
         </>
@@ -113,7 +115,7 @@ function App() {
                 <main>
                     <section className="hero">
                         <div className="hero-primary">
-                            <img className="brand" src="/brand/logo-horizontal.svg" alt="InforManiacs" />
+                            <img className="brand" src={logo} alt="InforManiacs" />
                             <div className="eyebrow">
                                 Tech with Personality
                             </div>
@@ -127,7 +129,7 @@ function App() {
                         <div className="spec">
                             <div>
                                 <span>ESTADO</span>
-                                <strong className="pixel">PRELANZAMIENTO</strong>
+                                <strong className="pixel">LANZAMIENTO</strong>
                             </div>
                             <div>
                                 <span>ORIGEN</span>
